@@ -1,0 +1,46 @@
+/* Admin Page Styles */
+.admin-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.admin-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.admin-card:hover:not(.disabled) {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.admin-card i {
+    font-size: 2.5rem;
+}
+
+.admin-card h3 {
+    margin: 0;
+}
+
+.admin-card p {
+    opacity: 0.9;
+    margin: 0;
+}
+
+.admin-card.disabled {
+    background: #f0f0f0;
+    color: #999;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
